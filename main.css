@@ -1,0 +1,69 @@
+@keyframes ninethirty-body {
+    0%, 50% {
+        color: white;
+        background-color: rgb(22, 22, 24);
+    }
+
+    100% {
+        color: black;
+        background-color: white;
+    }
+}
+
+@keyframes ninethirty-clock {
+    0%, 50% {
+        text-shadow:
+            0 0 100px rgba(255, 255, 137, 1),
+            0 0 200px rgba(255, 255, 137, 1),
+            0 0 300px rgba(255, 255, 137, 1),
+            0 0 400px rgba(255, 255, 137, 1);
+    }
+
+    100% {
+        text-shadow: 0 0 200px rgba(0,0,0,0);
+    }
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-family: 'Comic Sans MS', cursive;
+    height: 100vh;
+    overflow: hidden;
+
+    padding: 0;
+    margin: 0;
+    user-select: none;
+    /* animation: ninethirty-body 15s ease 0s infinite; */
+}
+
+#confirm {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+
+    position: absolute;
+    height: 100vh;
+    width: 100vw;
+    font-size: 5em;
+    background-color: white;
+}
+
+#clock {
+    margin: 0;
+    font-size: 15em;
+    /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+    /* animation: ninethirty-clock 15s ease 0s infinite; */
+}
+
+#sullivan {
+    position: absolute;
+    z-index: -1;
+    width: 80vw;
+    height: 80vw;
+    opacity: 0.2;
+    top: 150px;
+}
