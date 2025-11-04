@@ -30,12 +30,14 @@ body {
     justify-content: center;
     flex-direction: column;
     font-family: 'Comic Sans MS', cursive;
-    height: 100vh;
+    height: 100dvh;
     overflow: hidden;
 
     padding: 0;
     margin: 0;
     user-select: none;
+    font-size: min(4vw, 2em);
+    text-align: center;
     /* animation: ninethirty-body 15s ease 0s infinite; */
 }
 
@@ -46,15 +48,15 @@ body {
     user-select: none;
 
     position: absolute;
-    height: 100vh;
-    width: 100vw;
-    font-size: 5em;
+    height: 100dvh;
+    width: 100dvw;
+    font-size: 15vh;
     background-color: white;
 }
 
 #clock {
     margin: 0;
-    font-size: 15em;
+    font-size: min(25vw, 8em);
     /* animation: name duration timing-function delay iteration-count direction fill-mode; */
     /* animation: ninethirty-clock 15s ease 0s infinite; */
 }
@@ -62,8 +64,8 @@ body {
 #sullivan {
     position: absolute;
     z-index: -1;
-    width: 80vw;
-    height: 80vw;
+    width: 80dvw;
+    height: 80dvh;
     opacity: 0.2;
     top: 150px;
 }
